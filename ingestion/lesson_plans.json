@@ -1,0 +1,19 @@
+{
+  "what-is-bitcoin": {
+    "title": "What Is Bitcoin?",
+    "steps": [
+      { "step": 1, "query": "what is bitcoin", "focus": "definition and origin" },
+      { "step": 2, "query": "why was bitcoin created", "focus": "problem it solves" },
+      { "step": 3, "query": "how does bitcoin work", "focus": "blockchain basics" },
+      { "step": 4, "query": "who controls bitcoin", "focus": "decentralization" }
+    ]
+  },
+  "bitcoin-wallets": {
+    "title": "Bitcoin Wallets & Safety",
+    "steps": [
+      { "step": 1, "query": "what is a bitcoin wallet", "focus": "types of wallets" },
+      { "step": 2, "query": "what is a seed phrase", "focus": "backup and security" },
+      { "step": 3, "query": "what is self-custody", "focus": "why it matters" }
+    ]
+  }
+}
